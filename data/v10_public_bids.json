@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-10T08:18:28+00:00",
+  "generated_at_utc": "2026-12-11T04:25:07+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-  "dataset_request_url": "https://data.cityofnewyork.us/resource/3khw-qi8f.json?%24limit=2000&%24where=due_date+%3E%3D+%272026-12-10T00%3A00%3A00%27&%24order=due_date+ASC",
+  "dataset_request_url": "https://data.cityofnewyork.us/resource/3khw-qi8f.json?%24limit=2000&%24where=due_date+%3E%3D+%272026-12-11T00%3A00%3A00%27&%24order=due_date+ASC",
   "market": "New York City",
-  "count": 76,
-  "new_since_previous_run": 19,
+  "count": 71,
+  "new_since_previous_run": 1,
   "note": "PUBLIC procurement signals, not verified customers, contacts, bookings, or earned revenue.",
   "opportunities": [
     {
@@ -24,9 +24,9 @@
     },
     {
       "id": "20261118002",
-      "title": "Facility Maintenance Information System",
+      "title": "Correction: Facility Maintenance Information System",
       "agency": "NYC Health + Hospitals",
-      "due_date": "2026-12-28",
+      "due_date": "2027-02-05",
       "score": 28,
       "category": "Goods and Services",
       "source": "NYC Open Data · Current Solicitations",
@@ -88,15 +88,15 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20260922020",
-      "title": "Bid Extension: 82626B0065-BEDC - CSO-GC-SFS-OH-CP3 Construction of CSO Facilities for Gowanus Canal",
-      "agency": "Environmental Protection",
-      "due_date": "2026-12-10",
-      "score": 18,
+      "id": "20261202024",
+      "title": "SMD_A&CM_RFQ #518120 - Elevator Rehabilitation at Marlboro Houses",
+      "agency": "Housing Authority",
+      "due_date": "2027-01-20",
+      "score": 24,
       "category": "Construction/Construction Services",
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "82626B0065",
+      "pin": "518120",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
@@ -127,19 +127,6 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20261102019",
-      "title": "Correction: CT Scanner Suite Renovation - GC & MISC MEP Trades",
-      "agency": "NYC Health + Hospitals",
-      "due_date": "2026-12-16",
-      "score": 15,
-      "category": "Construction/Construction Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "37202341",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
       "id": "20261102020",
       "title": "Correction: Metropolitan - Nuclear Camera Suite Renovation GC Work and MISC MEP Trades",
       "agency": "NYC Health + Hospitals",
@@ -153,10 +140,23 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
+      "id": "20261102019",
+      "title": "Correction: CT Scanner Suite Renovation - GC & MISC MEP Trades",
+      "agency": "NYC Health + Hospitals",
+      "due_date": "2026-12-16",
+      "score": 15,
+      "category": "Construction/Construction Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "37202341",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
       "id": "20260421016",
-      "title": "Correction: 85624B0012-CSB 25th FL Construction at 1 Centre Street",
+      "title": "Bid Extension: 85624B0012-CSB 25th FL Construction at 1 Centre Street",
       "agency": "Citywide Administrative Services",
-      "due_date": "2026-12-17",
+      "due_date": "2027-01-07",
       "score": 15,
       "category": "Construction/Construction Services",
       "source": "NYC Open Data · Current Solicitations",
@@ -205,32 +205,6 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20261023014",
-      "title": "SMD Services IDIQ Contract for MAINTENANCE, SERVICE AND REPAIR OF EMERGENCY BACK-UP GENERATORS, AT VARIOUS NYCHA DEVELOPMENTS, CITYWIDE",
-      "agency": "Housing Authority",
-      "due_date": "2026-12-10",
-      "score": 12,
-      "category": "Construction/Construction Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "528491",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
-      "id": "20260319032",
-      "title": "Bid Extension: Requirement Contract for Electrical Installations and Repair",
-      "agency": "Education",
-      "due_date": "2026-12-10",
-      "score": 12,
-      "category": "Goods and Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "B5721040",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
       "id": "20261125013",
       "title": "SMD_Services_Requirements Contract for Preventative Maintenance, and Service Repairs of Various Size Diesel Generators (EMSD) at Various NYCHA Locations Citywide",
       "agency": "Housing Authority",
@@ -266,19 +240,6 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "85624B0007",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
-      "id": "20261106026",
-      "title": "FMC-ROLLUP DOOR-2027 - Installation and Repair of overhead roll up doors, Citywide",
-      "agency": "Environmental Protection",
-      "due_date": "2026-12-10",
-      "score": 11,
-      "category": "Construction Related Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "82627B0008",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
@@ -383,32 +344,6 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "02201602_Jacobi_MDF",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
-      "id": "20261027028",
-      "title": "82627B0013-BEPA: GI-CONS-9: Installation of green infrastructure along North and South Conduit in Queens",
-      "agency": "Environmental Protection",
-      "due_date": "2026-12-10",
-      "score": 9,
-      "category": "Construction/Construction Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "82627B0013",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
-      "id": "20261027010",
-      "title": "Correction: Construction Management Services for the Rehabilitation of the Wallkill Blow-off Chamber",
-      "agency": "Environmental Protection",
-      "due_date": "2026-12-10",
-      "score": 9,
-      "category": "Construction Related Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "82627P0005",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
