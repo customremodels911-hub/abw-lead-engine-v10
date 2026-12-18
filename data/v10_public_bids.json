@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-18T09:37:46+00:00",
+  "generated_at_utc": "2026-12-18T16:46:38+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
   "dataset_request_url": "https://data.cityofnewyork.us/resource/3khw-qi8f.json?%24limit=2000&%24where=due_date+%3E%3D+%272026-12-18T00%3A00%3A00%27&%24order=due_date+ASC",
   "market": "New York City",
-  "count": 65,
-  "new_since_previous_run": 0,
+  "count": 68,
+  "new_since_previous_run": 3,
   "note": "PUBLIC procurement signals, not verified customers, contacts, bookings, or earned revenue.",
   "opportunities": [
     {
@@ -192,19 +192,6 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20261125013",
-      "title": "SMD_Services_Requirements Contract for Preventative Maintenance, and Service Repairs of Various Size Diesel Generators (EMSD) at Various NYCHA Locations Citywide",
-      "agency": "Housing Authority",
-      "due_date": "2027-01-07",
-      "score": 12,
-      "category": "Goods and Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "528556",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
       "id": "20260821028",
       "title": "Bid Extension: CSB 161 ST Elevator Modernization Rebid",
       "agency": "Citywide Administrative Services",
@@ -227,6 +214,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "85624B0007",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261125013",
+      "title": "Bid Extension: SMD_Services_Requirements Contract for Preventative Maintenance, and Service Repairs of Various Size Diesel Generators (EMSD) at Various NYCHA Locations Citywide",
+      "agency": "Housing Authority",
+      "due_date": "2027-01-21",
+      "score": 12,
+      "category": "Goods and Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "528556",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
@@ -426,6 +426,32 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
+      "id": "20261210024",
+      "title": "Carpenter Services Time & Material at Various NYCHA Developments Citywide with Borough Focus",
+      "agency": "Housing Authority",
+      "due_date": "2027-01-28",
+      "score": 9,
+      "category": "Construction/Construction Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261208017",
+      "title": "Elevator Modernization - 615 W 150 St Manhattan",
+      "agency": "Housing Preservation and Development",
+      "due_date": "2027-01-11",
+      "score": 8,
+      "category": "Construction/Construction Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "80627B0009",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
       "id": "20261130009",
       "title": "IDIQ General Plumbing Services at Various NYCHA Developments Citywide with Queens and Staten Island Borough Focus",
       "agency": "Housing Authority",
@@ -513,6 +539,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "21202303",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261211023",
+      "title": "INVITATION FOR BIDS- CONCESSION FOR THE INSTALLATION, OPERATION, AND MAINTENANCE OF BEVERAGE AND SNACK VENDING MACHINES AT FACILITIES CITYWIDE",
+      "agency": "Administration for Children's Services",
+      "due_date": "2027-01-26",
+      "score": 6,
+      "category": "Services (other than human services)",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "068-26-ADM-0004",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
