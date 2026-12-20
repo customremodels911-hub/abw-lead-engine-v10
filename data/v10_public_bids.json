@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T09:24:16+00:00",
+  "generated_at_utc": "2026-12-20T16:09:48+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
@@ -608,15 +608,15 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20261201015",
-      "title": "QG-326M Queens Street Tree Planting FY27 CBs 1-2, 5",
+      "id": "20261201014",
+      "title": "QG-426M Queens Street Tree Planting FY27 CBs 7, 9, 10, 14",
       "agency": "Parks and Recreation",
       "due_date": "2026-12-29",
       "score": 4,
       "category": "Construction/Construction Services",
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "84627B0037",
+      "pin": "84627B0038",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
@@ -634,19 +634,6 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20261201014",
-      "title": "QG-426M Queens Street Tree Planting FY27 CBs 7, 9, 10, 14",
-      "agency": "Parks and Recreation",
-      "due_date": "2026-12-29",
-      "score": 4,
-      "category": "Construction/Construction Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "84627B0038",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
       "id": "20261201016",
       "title": "QG-226M Queens Street Tree Planting FY27 CBs 3, 4, 6, 8",
       "agency": "Parks and Recreation",
@@ -656,6 +643,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "84627B0036",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261201015",
+      "title": "QG-326M Queens Street Tree Planting FY27 CBs 1-2, 5",
+      "agency": "Parks and Recreation",
+      "due_date": "2026-12-29",
+      "score": 4,
+      "category": "Construction/Construction Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "84627B0037",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
