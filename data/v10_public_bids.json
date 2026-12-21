@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-21T10:36:26+00:00",
+  "generated_at_utc": "2026-12-21T20:15:03+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
   "dataset_request_url": "https://data.cityofnewyork.us/resource/3khw-qi8f.json?%24limit=2000&%24where=due_date+%3E%3D+%272026-12-21T00%3A00%3A00%27&%24order=due_date+ASC",
   "market": "New York City",
-  "count": 66,
-  "new_since_previous_run": 0,
+  "count": 69,
+  "new_since_previous_run": 3,
   "note": "PUBLIC procurement signals, not verified customers, contacts, bookings, or earned revenue.",
   "opportunities": [
     {
@@ -426,6 +426,19 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
+      "id": "20261215023",
+      "title": "TD/CSS for the Rehabilitations of Crooke Avenue over BMT Subway, Brighton; Caton Avenue over BMT Subway, Brighton and Church Avenue over BMT Bridges",
+      "agency": "Transportation",
+      "due_date": "2027-02-01",
+      "score": 9,
+      "category": "Construction Related Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "84127P0007",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
       "id": "20261208017",
       "title": "Elevator Modernization - 615 W 150 St Manhattan",
       "agency": "Housing Preservation and Development",
@@ -461,6 +474,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "2877",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261215004",
+      "title": "Invitation for Bid for System Wide Painting Services to be Awarded to Multiple Firms",
+      "agency": "Public Library - Queens",
+      "due_date": "2027-01-19",
+      "score": 8,
+      "category": "Construction Related Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "1226-1",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
@@ -825,6 +851,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "82626B0068",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261214001",
+      "title": "TRANSPORT OF POLL-SITE VOTING SYSTEM SUPPLIES",
+      "agency": "Board of Elections",
+      "due_date": "2027-01-28",
+      "score": 4,
+      "category": "Goods and Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "003202715",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
