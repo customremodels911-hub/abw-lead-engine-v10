@@ -1,14 +1,27 @@
 {
-  "generated_at_utc": "2026-12-23T10:01:29+00:00",
+  "generated_at_utc": "2026-12-23T17:54:20+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
   "dataset_request_url": "https://data.cityofnewyork.us/resource/3khw-qi8f.json?%24limit=2000&%24where=due_date+%3E%3D+%272026-12-23T00%3A00%3A00%27&%24order=due_date+ASC",
   "market": "New York City",
-  "count": 70,
-  "new_since_previous_run": 0,
+  "count": 73,
+  "new_since_previous_run": 3,
   "note": "PUBLIC procurement signals, not verified customers, contacts, bookings, or earned revenue.",
   "opportunities": [
+    {
+      "id": "20261216016",
+      "title": "SMD_Services_IDIQ Contract for Electrical Work: Medium Voltage Equipment Maintenance, Service and Repair (Technical Resources) at Various NYCHA Developments Citywide",
+      "agency": "Housing Authority",
+      "due_date": "2027-01-21",
+      "score": 28,
+      "category": "Goods and Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "528581",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
     {
       "id": "20261118002",
       "title": "Correction: Facility Maintenance Information System",
@@ -140,6 +153,19 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
+      "id": "20261209009",
+      "title": "Elevator Maintenance Services",
+      "agency": "NYC Health + Hospitals",
+      "due_date": "2027-02-24",
+      "score": 14,
+      "category": "Services (other than human services)",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "2887",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
       "id": "20261013013",
       "title": "Bid Extension: 22202201- NYC H+H - Gotham/ East New York - ADA Restroom, Office Storage and Lounge Renovation",
       "agency": "NYC Health + Hospitals",
@@ -240,6 +266,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "528556",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261217010",
+      "title": "Vendor Management and Engineering Consulting Services",
+      "agency": "Administration for Children's Services",
+      "due_date": "2027-01-29",
+      "score": 12,
+      "category": "Services (other than human services)",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "06826B0004",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
@@ -427,7 +466,7 @@
     },
     {
       "id": "20261210024",
-      "title": "Carpenter Services Time & Material at Various NYCHA Developments Citywide with Borough Focus",
+      "title": "Correction: Carpenter Services Time & Material at Various NYCHA Developments Citywide with Borough Focus",
       "agency": "Housing Authority",
       "due_date": "2027-01-28",
       "score": 9,
