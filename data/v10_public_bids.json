@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T02:35:12+00:00",
+  "generated_at_utc": "2026-12-27T10:18:15+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
@@ -738,19 +738,6 @@
       "next_action": "Review official bid notice and bidding portal before responding"
     },
     {
-      "id": "20261201018",
-      "title": "BG-326M Brooklyn Street Tree Planting FY27 CB 11, 12, 17, 18",
-      "agency": "Parks and Recreation",
-      "due_date": "2026-12-30",
-      "score": 4,
-      "category": "Construction/Construction Services",
-      "source": "NYC Open Data · Current Solicitations",
-      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
-      "pin": "84627B0035",
-      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
-      "next_action": "Review official bid notice and bidding portal before responding"
-    },
-    {
       "id": "20261201019",
       "title": "BG-226M Brooklyn Street Tree Planting FY27 CB 2-5,8-10,15-16",
       "agency": "Parks and Recreation",
@@ -773,6 +760,19 @@
       "source": "NYC Open Data · Current Solicitations",
       "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
       "pin": "84627B0040",
+      "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
+      "next_action": "Review official bid notice and bidding portal before responding"
+    },
+    {
+      "id": "20261201018",
+      "title": "BG-326M Brooklyn Street Tree Planting FY27 CB 11, 12, 17, 18",
+      "agency": "Parks and Recreation",
+      "due_date": "2026-12-30",
+      "score": 4,
+      "category": "Construction/Construction Services",
+      "source": "NYC Open Data · Current Solicitations",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
+      "pin": "84627B0035",
       "verification": "Public procurement signal; scope, licensing, eligibility and availability require manual verification",
       "next_action": "Review official bid notice and bidding portal before responding"
     },
