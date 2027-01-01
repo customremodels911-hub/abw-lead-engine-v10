@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T11:06:19+00:00",
+  "generated_at_utc": "2027-01-01T18:52:09+00:00",
   "source": "NYC Open Data / Current Solicitations",
   "api_endpoint": "https://data.cityofnewyork.us/resource/3khw-qi8f.json",
   "source_page": "https://data.cityofnewyork.us/City-Government/Current-Solicitations/3khw-qi8f",
@@ -427,7 +427,7 @@
     },
     {
       "id": "20260820037",
-      "title": "Bid Extension: 85625B0011-CSB General Construction RC Man. & Bronx",
+      "title": "Correction: 85625B0011-CSB General Construction RC Man. & Bronx",
       "agency": "Citywide Administrative Services",
       "due_date": "2027-01-21",
       "score": 9,
